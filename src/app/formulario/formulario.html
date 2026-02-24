@@ -1,0 +1,85 @@
+<div class="p-4 flex-grow-1 form-container">
+
+  <div class="d-flex flex-wrap justify-content-between align-items-start mb-3 gap-3">
+    <div>
+      <h5 class="fw-bold mb-1 page-title">Nuevo formulario</h5>
+      <p class="text-muted small mb-0">Complete sus datos y continúe con los siguientes pasos.</p>
+    </div>
+
+    <div class="d-flex gap-2">
+      <button class="btn text-white px-4 d-flex align-items-center gap-2 shadow-sm custom-btn-primary">
+        <i class="bi bi-save"></i> <span class="fw-medium small">Guardar</span>
+      </button>
+      
+      <button (click)="abrirModal()" class="btn text-white px-4 d-flex align-items-center gap-2 shadow-sm custom-btn-primary">
+        <i class="bi bi-file-earmark-plus"></i> 
+        <span class="fw-medium small">NUEVO</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="row g-4 mb-4">
+    <div class="col-12 col-xl-7">
+      <div class="card border-0 shadow-sm rounded-4 p-4 h-100 bg-white custom-card-border">
+        
+        <div class="row g-3 mb-3">
+          <div class="col-12 col-md-6">
+            <label class="form-label custom-label">Nombre de categoría<span class="text-danger ms-1">*</span></label>
+            <input type="text" class="form-control custom-input" placeholder="Introducir la categoría">
+          </div>
+          <div class="col-12 col-md-6">
+            <label class="form-label custom-label">Nombre de categoría<span class="text-danger ms-1">*</span></label>
+            <input type="text" class="form-control custom-input" placeholder="Introducir la categoría">
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label custom-label">Empresa<span class="text-danger ms-1">*</span></label>
+          <select class="form-select custom-input">
+            <option selected disabled>Seleccionar una empresa</option>
+            <option value="1">LVL Consulting</option>
+            <option value="2">Otra Empresa S.A.C.</option>
+          </select>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label custom-label">Tipo de empresa</label>
+          <select class="form-select custom-input">
+            <option selected disabled>Seleccionar tipo de empresa</option>
+            <option value="1">Tecnología</option>
+            <option value="2">Finanzas</option>
+          </select>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label custom-label">Tipo de empresa</label>
+          <select class="form-select custom-input">
+            <option selected disabled>Seleccionar tipo de empresa</option>
+            <option value="1">Privada</option>
+            <option value="2">Pública</option>
+          </select>
+        </div>
+
+        <div class="mb-2">
+          <label class="form-label custom-label">Descripción</label>
+          <textarea class="form-control custom-input" rows="6" placeholder="Escribe una descripción para la categoría"></textarea>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-xl-5">
+      <div class="card border-0 shadow-sm rounded-4 p-4 h-100 bg-white d-flex flex-column custom-card-border">
+        <p class="custom-label mb-4 text-md">Documentos</p>
+        <div class="flex-grow-1 d-flex flex-column align-items-center justify-content-center text-center">
+          <i class="bi bi-file-earmark-arrow-up mb-3 upload-icon"></i>
+          <button class="btn text-white px-4 py-2 mb-2 custom-btn-primary shadow-sm btn-text-sm">
+            Seleccionar archivos
+          </button>
+          <span class="text-muted helper-text">o arrastra y suelta los PDF aquí</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<app-nuevo-formulario *ngIf="isModalVisible" (cerrar)="cerrarModal()"></app-nuevo-formulario>

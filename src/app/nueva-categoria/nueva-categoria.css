@@ -1,0 +1,46 @@
+/* ESTILOS GENERALES Y ESTRUCTURA */
+.modal-title-custom {
+  color: #10217d;
+}
+
+.upload-area-bg {
+  background-color: #f8f9fc;
+}
+
+.btn-remove-img {
+  width: 24px;
+  height: 24px;
+  line-height: 1;
+}
+
+.icon-sm {
+  font-size: 14px;
+}
+
+.btn-primary-custom {
+  background-color: #10217d;
+}
+
+.modal-backdrop-custom {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1050; 
+}
+
+.modal-dialog-custom {
+  width: 100%;
+  max-width: 500px; 
+  max-height: 90vh; 
+  overflow-y: auto;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}

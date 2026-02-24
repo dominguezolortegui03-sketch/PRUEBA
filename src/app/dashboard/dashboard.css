@@ -1,0 +1,115 @@
+/* ESTILOS GENERALES DEL DASHBOARD*/
+.dashboard-container {
+  background-color: #f8f9fc;
+  min-height: 100%;
+}
+
+.dashboard-title {
+  color: #10217d;
+}
+
+/* UTILIDADES DE TEXTO */
+.text-xs {
+  font-size: 11px;
+}
+
+.text-sm-custom {
+  font-size: 12px;
+}
+
+/* ESTILOS DE LAS ETIQUETAS */
+.custom-badge {
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.badge-green-light {
+  background-color: #e6f9ed;
+  color: #17c964; 
+}
+
+.badge-red-light {
+  background-color: #ffeef0; 
+  color: #f31260; 
+}
+
+/*  GRÁFICA SVG (HISTORIAL DE VENTAS) */
+.chart-container {
+  height: 200px;
+  width: 100%;
+}
+
+.chart-svg {
+  width: 100%;
+  height: 100%;
+  padding: 0 30px;
+}
+
+.y-axis-labels-left {
+  left: 0;
+  top: 0;
+  z-index: 1;
+}
+
+.y-axis-labels-right {
+  right: 0;
+  top: 0;
+  z-index: 1;
+}
+
+/* GRÁFICO DE DONA */
+.css-donut-chart {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  
+  background: conic-gradient(
+    #1cf0a5 0% 45%,      
+    #212529 45% 65%,     
+    #3b82f6 65% 100%     
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0; 
+}
+
+.donut-hole {
+  width: 75px;
+  height: 75px;
+  background-color: #ffffff;
+  border-radius: 50%;
+}
+
+/* BARRAS DE PROGRESO (REFERIDOS Y DÍAS)*/
+.progress-track-custom {
+  height: 6px;
+  width: 100%;
+}
+
+.progress-fill-custom {
+  width: 60%;
+  height: 100%;
+}
+
+.referrals-progress-container {
+  height: 8px;
+  border-radius: 10px;
+  background-color: #f1f5f9;
+}
+
+.referrals-progress-bar {
+  border-radius: 10px;
+}
+
+/*  COLORES PARA BARRAS */
+.custom-bg-green {
+  background-color: #1cf0a5 !important;
+}
+
+.custom-bg-blue {
+  background-color: #4f82f5 !important;
+}

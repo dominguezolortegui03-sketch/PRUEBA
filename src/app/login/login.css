@@ -1,0 +1,101 @@
+/* Centrar la tarjeta en la pantalla */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f8f9fa; 
+
+  /* --- MAGIA DEL FONDO --- */
+  background-image: url('https://img.freepik.com/vector-cao-cap/khai-niem-ket-noi-mang-toan-cau-truc-quan-hoa-du-lieu-lon-giao-tiep-mang-xa-hoi-trong-mang-may-tinh-toan-cau-cong-nghe-internet-kinh-doanh-khoa-hoc-minh-hoa-vector_230610-857.jpg');
+  background-size: cover; 
+  background-position: center; 
+  background-repeat: no-repeat; 
+  background-color: #0b132b; 
+}
+
+/* Diseño de la tarjeta blanca */
+.login-card {
+  padding: 30px;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border: none;
+}
+
+
+h1 {
+  color: #10217d;
+  font-size: 24px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.subtitle {
+  text-align: center;
+  color: #6c757d;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+label {
+  font-size: 13px;
+  font-weight: bold;
+  color: #4b5563;
+}
+
+.terms {
+  font-size: 12px;
+  color: #6c757d;
+  margin-bottom: 20px;
+}
+
+.terms a {
+  color: #10217d;
+  font-weight: bold;
+}
+
+/* Botones */
+.main-btn {
+  width: 100%;
+  background-color: #10217d;
+  border: none;
+  padding: 10px;
+}
+
+.main-btn:hover {
+  background-color: #0c185c;
+}
+
+
+.divider {
+  text-align: center;
+  margin: 20px 0;
+  border-top: 1px solid #e5e7eb;
+  line-height: 0.1em;
+}
+
+.divider span {
+  background: #fff;
+  padding: 0 10px;
+  color: #6c757d;
+  font-size: 12px;
+}
+
+
+.social-login {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.social-login button {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  font-weight: bold;
+}
+
+.fb-btn { background-color: #3b5998; border: none; }
+.adobe-btn { background-color: #ff0000; border: none; }

@@ -1,0 +1,113 @@
+<div class="d-flex" style="min-height: 100vh; background-color: #f8f9fc;">
+
+  <aside class="bg-white border-end d-flex flex-column sidebar" [class.collapsed]="isSidebarCollapsed">
+    
+    <div class="p-4 d-flex align-items-center logo-container" 
+         [class.justify-content-between]="!isSidebarCollapsed"
+         [class.justify-content-center]="isSidebarCollapsed">
+      
+      @if (!isSidebarCollapsed) {
+        <div class="d-flex align-items-center gap-2 overflow-hidden animate-fade">
+          <div class="flex-shrink-0 d-flex align-items-center justify-content-center" style="width: 35px; height: 35px;">
+            <img [src]="logoUrl" alt="Logo LVL" class="img-fluid object-fit-contain" style="max-width: 100%; max-height: 100%;">
+          </div>
+          <h5 class="m-0 fw-bold sidebar-text" style="color: #10217d; letter-spacing: -0.5px; white-space: nowrap;">
+            LVL <span class="fw-normal" style="font-size: 12px;">CONSULTING</span>
+          </h5>
+        </div>
+      }
+
+     <button class="btn border-0 d-flex align-items-center justify-content-center p-2 rounded-circle hover-effect menu-toggle-btn" 
+        (click)="isSidebarCollapsed = !isSidebarCollapsed">
+  <i class="bi bi-list fs-4" style="color: #10217d;"></i>
+</button>
+    </div>
+
+    <div class="px-3 flex-grow-1 overflow-x-hidden">
+      <p class="text-muted small mb-3 px-2 sidebar-text">Menu</p>
+      <ul class="nav flex-column gap-1 sidebar-menu">
+        <li class="nav-item">
+          <a routerLink="/dashboard" routerLinkActive="active" class="nav-link">
+            <i class="bi bi-grid-fill"></i>
+            <span class="sidebar-text">Dashboard</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a routerLink="/paginas-web" routerLinkActive="active" class="nav-link">
+            <i class="bi bi-box-seam"></i>
+            <span class="sidebar-text">Productos</span>
+            <i class="bi bi-chevron-right ms-auto small sidebar-text"></i>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link">
+            <i class="bi bi-phone"></i>
+            <span class="sidebar-text">Apps</span>
+            <i class="bi bi-chevron-right ms-auto small sidebar-text"></i>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link d-flex align-items-center" (click)="isPaginasWebOpen = !isPaginasWebOpen" style="cursor: pointer;">
+            <i class="bi bi-tv"></i>
+            <span class="sidebar-text">Páginas webs</span>
+            <i class="bi ms-auto small sidebar-text" [class.bi-chevron-right]="!isPaginasWebOpen" [class.bi-chevron-down]="isPaginasWebOpen"></i>
+          </a>
+
+          <div class="collapse" [class.show]="isPaginasWebOpen && !isSidebarCollapsed">
+            <ul class="nav flex-column mt-1 gap-1 px-3">
+              <li class="nav-item">
+                <a routerLink="/formulario" routerLinkActive="active-submenu" class="nav-link sub-link">Administrador</a>
+              </li>
+              <li class="nav-item"><a href="#" class="nav-link sub-link">Recursos humanos</a></li>
+              <li class="nav-item"><a href="#" class="nav-link sub-link">Estudios contables</a></li>
+              <li class="nav-item"><a href="#" class="nav-link sub-link">Logística</a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link">
+            <i class="bi bi-grid-3x2"></i>
+            <span class="sidebar-text">Servidores</span>
+            <i class="bi bi-chevron-right ms-auto small sidebar-text"></i>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </aside>
+
+  <main class="flex-grow-1 d-flex flex-column">
+    <header class="bg-white border-bottom px-4 py-3 d-flex justify-content-between align-items-center">
+      <div class="d-flex align-items-center gap-3">
+        <div>
+          <h4 class="mb-1 d-none d-sm-block" style="font-size: 1.1rem; color: #4b5563;">¡Te damos la bienvenida Miguel!</h4>
+          <small class="text-muted d-none d-sm-block">Lunes, 15 de abril, 2024</small>
+        </div>
+      </div>
+      
+      <div class="d-flex align-items-center gap-4">
+        <div class="d-flex align-items-center gap-2" style="cursor: pointer;">
+          <span class="fi fi-es rounded-1" style="font-size: 1.2rem;"></span>
+          <span class="text-dark small fw-semibold">Español</span>
+          <i class="bi bi-chevron-down small text-muted"></i>
+        </div>
+        <div class="d-flex gap-3 text-muted fs-5">
+          <i class="bi bi-grid-3x3-gap"></i>
+          <i class="bi bi-bell"></i>
+          <i class="bi bi-gear"></i>
+        </div>
+        <div class="vr text-muted" style="opacity: 0.2;"></div>
+        <div class="d-flex align-items-center gap-3" style="cursor: pointer;">
+          <img src="https://ui-avatars.com/api/?name=Miguel+Liberato&background=f0f0f0&color=333" class="rounded-circle"
+            width="40" height="40" alt="Avatar">
+          <div class="d-none d-md-block">
+            <p class="mb-0 fw-bold" style="font-size: 14px; color: #374151;">Miguel Liberato</p>
+            <p class="mb-0 text-muted" style="font-size: 12px;">CEO LVL Consulting</p>
+          </div>
+          <i class="bi bi-chevron-down small text-muted"></i>
+        </div>
+      </div>
+    </header>
+
+    <router-outlet></router-outlet>
+  </main>
+</div>

@@ -1,0 +1,73 @@
+<div class="modal-backdrop-custom" (click)="cerrar()">
+  <div class="modal-dialog-custom bg-white rounded-4 shadow-lg" (click)="$event.stopPropagation()">
+    
+    <div class="d-flex justify-content-between align-items-center p-4 border-bottom">
+      <h5 class="fw-bold mb-0 modal-title-custom">Agregar categoría</h5>
+      <button class="btn border-0 text-muted p-0" (click)="cerrar()">
+        <i class="bi bi-x-lg fs-5"></i>
+      </button>
+    </div>
+
+    <div class="p-4">
+      
+      <div class="mb-3">
+        <label class="form-label text-muted small fw-medium">Nombre de la categoría</label>
+        <input type="text" class="form-control text-muted" placeholder="Ej. Recursos gráficos" [(ngModel)]="nuevaCategoria.nombre">
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label text-muted small fw-medium">Imagen representativa</label>
+        
+        <div class="card border border-dashed shadow-sm p-3 text-center upload-area-bg">
+          @if (!subiendo && !nuevaCategoria.imagenUrl) {
+            <label class="btn btn-sm btn-outline-primary m-0 cursor-pointer">
+              <i class="bi bi-upload me-2"></i>Seleccionar imagen
+              <input type="file" class="d-none" (change)="onFileSelected($event)" accept="image/*">
+            </label>
+            <p class="text-muted small mt-2 mb-0">Sube una imagen (PNG, JPG)</p>
+          }
+
+          @if (subiendo) {
+            <div class="text-primary small fw-medium">
+              <span class="spinner-border spinner-border-sm me-2" role="status" aria-hidden="true"></span>
+              Subiendo a Cloudinary...
+            </div>
+          }
+
+          @if (nuevaCategoria.imagenUrl) {
+            <div class="position-relative d-inline-block">
+              <img [src]="nuevaCategoria.imagenUrl" class="rounded-3 object-fit-cover shadow-sm" width="80" height="80">
+              <button class="btn btn-sm btn-danger position-absolute top-0 start-100 translate-middle rounded-circle p-1 btn-remove-img" (click)="nuevaCategoria.imagenUrl = ''">
+                <i class="bi bi-x icon-sm"></i>
+              </button>
+            </div>
+            <p class="text-success small mt-2 mb-0 fw-medium">¡Imagen lista!</p>
+          }
+        </div>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label text-muted small fw-medium">Descripción</label>
+        <textarea class="form-control text-muted" rows="3" placeholder="Escribe una breve descripción..." [(ngModel)]="nuevaCategoria.descripcion"></textarea>
+      </div>
+
+      <div class="mb-4">
+        <label class="form-label text-muted small fw-medium">Tipo de contenido</label>
+        <select class="form-select text-muted" [(ngModel)]="nuevaCategoria.tipo">
+          <option value="" disabled selected>Seleccione el tipo</option>
+          <option value="Imágenes">Imágenes</option>
+          <option value="Documento">Documentos</option>
+          <option value="Videos">Videos</option>
+        </select>
+      </div>
+
+      </div>
+
+    <div class="p-4 border-top d-flex justify-content-end">
+      <button class="btn text-white rounded-3 px-4 d-flex align-items-center gap-2 btn-primary-custom" (click)="guardar()">
+        <i class="bi bi-save"></i> Guardar
+      </button>
+    </div>
+
+  </div>
+</div>

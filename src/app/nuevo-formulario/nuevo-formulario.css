@@ -1,0 +1,93 @@
+/* ESTILOS GENERALES Y ESTRUCTURA */
+.overlay-flex {
+  display: flex;
+}
+
+.modal-main-title {
+  color: #10217d;
+}
+
+.close-icon {
+  font-size: 1.2rem;
+}
+
+.modal-subtitle {
+  font-size: 14px;
+}
+
+.col-field {
+  width: 40%;
+}
+
+.col-show {
+  width: 30%;
+}
+
+.col-required {
+  width: 30%;
+}
+
+.btn-create {
+  border-radius: 8px;
+}
+
+/* ESTILOS DE LA VENTANA EMERGENTE */
+
+.custom-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.4); 
+  z-index: 1050; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.custom-modal-box {
+  width: 100%;
+  max-width: 600px;
+  max-height: 90vh; 
+  position: relative;
+}
+
+.custom-checkbox {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  border-color: #d1d5db;
+  border-radius: 4px;
+}
+
+.custom-checkbox:checked {
+  background-color: #10217d;
+  border-color: #10217d;
+}
+
+
+.form-switch .custom-switch {
+  width: 40px;
+  height: 20px;
+  cursor: pointer;
+  margin-left: 0; 
+  background-color: #e5e7eb; 
+  border-color: transparent;
+}
+
+.form-switch .custom-switch:checked {
+  background-color: #10217d; 
+  border-color: #10217d;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 10px;
+}

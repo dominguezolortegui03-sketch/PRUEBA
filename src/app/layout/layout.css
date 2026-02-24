@@ -1,0 +1,116 @@
+/* ESTILOS DINÁMICOS DEL SIDEBAR*/
+
+.sidebar {
+  width: 260px;
+  min-width: 260px;
+  transition: width 0.3s ease, min-width 0.3s ease;
+  overflow: hidden;
+}
+
+.sidebar.collapsed {
+  width: 80px;
+  min-width: 80px;
+}
+
+.logo-container {
+  min-height: 80px;
+  transition: all 0.3s ease;
+}
+
+.animate-fade {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateX(-10px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.sidebar-text {
+  transition: opacity 0.2s ease, visibility 0.2s ease;
+  opacity: 1;
+  visibility: visible;
+}
+
+.sidebar.collapsed .sidebar-text {
+  opacity: 0;
+  visibility: hidden;
+  width: 0;
+  display: none; 
+}
+
+.sidebar.collapsed .nav-link {
+  justify-content: center;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.sidebar.collapsed .nav-link i:first-child {
+  margin-right: 0;
+}
+
+.hover-effect:hover {
+  background-color: #f0f4ff !important;
+}
+
+.sidebar-menu .nav-link {
+  color: #6c757d;
+  font-weight: 500;
+  padding: 12px 16px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  transition: all 0.2s ease-in-out;
+  text-decoration: none;
+  margin-bottom: 4px;
+}
+
+.sidebar-menu .nav-link i:first-child {
+  margin-right: 14px;
+  font-size: 1.2rem;
+}
+
+.sidebar-menu .nav-link:hover {
+  background-color: #f8f9fa;
+  color: #10217d;
+}
+
+.sidebar-menu .nav-link.active {
+  background-color: #f0f4ff;
+  color: #10217d !important;
+  font-weight: 700;
+}
+
+.sidebar-menu .nav-link .bi-chevron-right {
+  opacity: 0.6;
+  font-size: 0.8rem;
+}
+
+header .bi-grid-3x3-gap, header .bi-bell, header .bi-gear {
+  transition: transform 0.2s ease, color 0.2s ease;
+  cursor: pointer;
+}
+
+header .bi-grid-3x3-gap:hover, header .bi-bell:hover, header .bi-gear:hover {
+  color: #10217d !important; 
+  transform: scale(1.1);
+}
+
+.sub-link {
+  font-size: 14px;
+  color: #6b7280;
+  padding: 10px 16px;
+  border-radius: 8px;
+  transition: all 0.2s ease-in-out;
+}
+
+.sub-link:hover {
+  background-color: #f8f9fc;
+  color: #10217d;
+}
+
+.active-submenu {
+  background-color: #f0f4ff !important;
+  color: #10217d !important;
+  font-weight: 600;
+}
